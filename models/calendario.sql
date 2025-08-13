@@ -1,4 +1,4 @@
-{{ config(materialized='table', alias='dim_calendario', schema='dim') }}
+{{ config(materialized='table', alias='dim_calendario', schema='dim11') }}
 
 with datas as (
     select

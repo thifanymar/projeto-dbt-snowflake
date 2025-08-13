@@ -1,6 +1,6 @@
 {{ config(
     materialized='table',
-    alias='dim_paciente',schema='dim'
+    alias='dim_paciente',schema='dim11'
 ) }}
 
 with distinct_dim as (
